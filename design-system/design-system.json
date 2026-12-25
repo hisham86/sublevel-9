@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T08:50:00Z"
+ },
+ "title": "Sublevel 9",
+ "namespace": "Sublevel9",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Hisham",
+  "at": "2026-12-25T08:50:00Z",
+  "via": "Claude",
+  "note": "Rebuilt on the black, amber, green, cyan and red command-centre palette"
+ }
+}
